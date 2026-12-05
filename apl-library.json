@@ -1,0 +1,20 @@
+{
+  "name": "pagefind",
+  "package": "pagefind",
+  "version": "1.0.0",
+  "title": "مكتبة pagefind — مكتبة pagefind للغة APL للغة APL",
+  "description": "مكتبة pagefind للغة APL. كلمات عربية للغة APL تلف حزمة pagefind.",
+  "entry": "pagefind_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pagefind"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pagefind"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pagefind"
+}
